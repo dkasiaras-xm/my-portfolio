@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dimitris Kasiaras — Senior Software Engineer</title>
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta
+    name="description"
+    content="Dimitris Kasiaras — Senior Software Engineer (Java / Spring). Over a decade building production systems across e-commerce, insurance, banking and lottery." />
+  <meta name="author" content="Dimitris Kasiaras" />
+  <meta name="theme-color" content="#0b0c0a" />
+  <meta name="color-scheme" content="dark light" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dimitris Kasiaras — Senior Software Engineer" />
+  <meta
+    property="og:description"
+    content="Over a decade turning complex business requirements into robust Java systems." />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dimitris Kasiaras — Senior Software Engineer" />
+  <meta
+    name="twitter:description"
+    content="Over a decade turning complex business requirements into robust Java systems." />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&family=DM+Serif+Display:ital@0;1&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+<!-- data-* attributes are kept in sync by ThemeService; set here as defaults to avoid FOUC -->
+<body data-hero="editorial" data-motion="on" data-grain="on" data-bg="curves" data-font="bodoni" data-theme="dark">
+  <!-- Resolve the persisted / OS colour scheme before Angular boots so there is
+       no flash of the wrong palette. Mirrors ThemeService.readInitialScheme(). -->
+  <script>
+    (function () {
+      try {
+        var key = 'gm-portfolio-scheme';
+        var s = localStorage.getItem(key);
+        if (s !== 'light' && s !== 'dark') {
+          s = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches
+            ? 'light'
+            : 'dark';
+        }
+        document.body.setAttribute('data-theme', s);
+        if (s === 'light') {
+          document.documentElement.style.setProperty('--accent', '#4c7a0b');
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', '#e2e8ee');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <app-root></app-root>
+</body>
+</html>
